@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Pooks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #fff0f0;
+      color: #4a1c1c;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #c80000;
+      margin-bottom: 10px;
+    }
+
+    .message {
+      font-size: 1.2rem;
+      background-color: #ffe6e6;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .photo-gallery img {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      margin-top: 20px;
+    }
+
+    .music {
+      margin: 40px 0;
+    }
+
+    .reasons {
+      background-color: #fff5f5;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      text-align: left;
+    }
+
+    .reasons ol {
+      columns: 2;
+      gap: 40px;
+      padding-left: 20px;
+    }
+
+    .reasons li {
+      margin-bottom: 10px;
+    }
+
+    audio {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Happy 19th Birthday, Pooks! 🎉</h1>
+    <p class="message">
+      My dearest Bubu, <br><br>
+      Happy 19th birthday to the most amazing soul I know! You are my sunshine on the darkest days and the peace in my
+      storm. I’m endlessly grateful for your love, your laughter, and every little thing that makes you *you*. <br><br>
+      I pray that God blesses you abundantly—beyond what your heart can imagine. May your path be filled with success,
+      joy, and boundless love. Thank you for choosing me, for being you, and for making me feel like the luckiest girl
+      in the world. <br><br>
+      I love you now and forever. 💘<br>
+      Your baby girl ❤️
+    </p>
+
+    <div class="photo-gallery">
+      <h2>📸 Our Memories</h2>
+      <img src="attached_assets/pooks bday.png.JPG" alt="Pooks Collage" />
+    </div>
+
+    <div class="music">
+      <h2>🎶 Our Song – Cupid by Lloyd</h2>
+      <audio controls autoplay loop>
+        <source src="attached_assets/Lloyd - Cupid ft. Awesome Jones___ [4tuSqN4pNF4].mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+
+    <div class="reasons">
+      <h2>💘 100 Reasons Why I Love You</h2>
+      <ol>
+        <li>You always make me smile</li>
+        <li>Your hugs feel like home</li>
+        <li>You believe in me even when I doubt myself</li>
+        <li>Your voice calms me</li>
+        <li>You’re incredibly handsome 😍</li>
+        <li>You know how to make me laugh</li>
+        <li>You never give up on me</li>
+        <li>Your eyes tell stories I could read forever</li>
+        <li>You love me at my worst</li>
+        <li>You inspire me to be better</li>
+        <li>You support my dreams</li>
+        <li>You’re my best friend</li>
+        <li>You always check up on me</li>
+        <li>You’re so thoughtful</li>
+        <li>You always notice the little things</li>
+        <li>You’re my safe place</li>
+        <li>You’re honest with me</li>
+        <li>You make life more beautiful</li>
+        <li>You dance like no one’s watching</li>
+        <li>You protect me</li>
+        <li>You pray with me</li>
+        <li>You’re goofy in the best way</li>
+        <li>You’re passionate</li>
+        <li>You’re smart and driven</li>
+        <li>You motivate me</li>
+        <li>You never let me feel alone</li>
+        <li>You spoil me with love</li>
+        <li>You know what I need before I ask</li>
+        <li>You always know what to say</li>
+        <li>You accept all of me</li>
+        <li>You’re my biggest cheerleader</li>
+        <li>You love God</li>
+        <li>You forgive me when I mess up</li>
+        <li>You never stay mad too long</li>
+        <li>You understand me</li>
+        <li>You’re so patient</li>
+        <li>You make everything feel okay</li>
+        <li>You’re my peace</li>
+        <li>You always come back</li>
+        <li>You’re good with kids</li>
+        <li>You’re my comfort person</li>
+        <li>You’re so chill and cool</li>
+        <li>You stay by my side no matter what</li>
+        <li>You’re so stylish</li>
+        <li>You make me feel beautiful</li>
+        <li>You challenge me in a good way</li>
+        <li>You’re my biggest flex 😌</li>
+        <li>You make normal days feel special</li>
+        <li>You look at me like I’m magic</li>
+        <li>You never give up on us</li>
+        <li>You believe in love</li>
+        <li>You tell me I’m your world</li>
+        <li>You want a future with me</li>
+        <li>You’re humble</li>
+        <li>You smell amazing 😘</li>
+        <li>You hold my hand when I’m anxious</li>
+        <li>You make sacrifices for me</li>
+        <li>You’re a real one</li>
+        <li>You remind me of what matters</li>
+        <li>You’ve got the softest heart</li>
+        <li>You’re a king 👑</li>
+        <li>You’re one of a kind</li>
+        <li>You make everything exciting</li>
+        <li>You never let me feel unloved</li>
+        <li>You kiss me like it’s the first time</li>
+        <li>You let me be silly</li>
+        <li>You laugh at my lame jokes</li>
+        <li>You’re just so YOU</li>
+        <li>You make me feel lucky every day</li>
+        <li>You’re my prayer come true</li>
+        <li>You bring out my inner child</li>
+        <li>You’re deep and soulful</li>
+        <li>You show me what real love is</li>
+        <li>You’re respectful</li>
+        <li>You listen even when I ramble</li>
+        <li>You share your world with me</li>
+        <li>You’re adventurous</li>
+        <li>You’re strong but soft</li>
+        <li>You’re intentional with your love</li>
+        <li>You make me feel like I belong</li>
+        <li>You’re consistent</li>
+        <li>You look good doing anything</li>
+        <li>You know how to comfort me</li>
+        <li>You treat me like a queen</li>
+        <li>You make life feel like a fairytale</li>
+        <li>You’re so good to my heart</li>
+        <li>You’re everything I prayed for</li>
+        <li>You never let go of me</li>
+        <li>You give the best cuddles</li>
+        <li>You laugh like sunshine</li>
+        <li>You’re soft with me even when life is hard</li>
+        <li>You’re my person</li>
+        <li>You’re my forever</li>
+        <li>You’re worth everything</li>
+        <li>You’re home</li>
+        <li>You chose me</li>
+        <li>You stayed</li>
+        <li>You loved me first</li>
+        <li>You’re my answered prayer</li>
+        <li>You complete me</li>
+        <li>You’re my always</li>
+        <li>You’re my soulmate</li>
+        <li>You’re the reason I believe in love</li>
+        <li>You’re the best part of my life</li>
+      </ol>
+    </div>
+  </div>
+</body>
+
+</html>
